@@ -1,5 +1,9 @@
 # Induced Demand: A Microscopic Perspective
 
+## Contribution
+
+This paper tests induced demand at the highway-link level rather than through aggregate state or regional totals. A Twin Cities panel for 1980–1998 shows that prior lane additions significantly increase subsequent vehicle travel while controlling for neighboring links and population, and finds smaller elasticities than studies that combine new construction with expansion.
+
 ## Bibliographic Information
 
 - Row ID: `paper-2003-09`
